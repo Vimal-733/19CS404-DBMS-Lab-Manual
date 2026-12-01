@@ -22,7 +22,7 @@
         You **do not need to edit** this file unless instructed.
       3. `output.md`
 
-         You **must update this file** with your answers and outputs
+         You **must update this file** with your answers and outputs.
          For each of the 10 Moodle-generated questions:
          - Paste the **question**
          - Write the **SQL query** inside the code block
