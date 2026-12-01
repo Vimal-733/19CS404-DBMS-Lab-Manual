@@ -9,7 +9,7 @@
 
 1. Fork this repository to your GitHub profile.
 2. For each experiment:
-   SQL queries based on questions generated randomly from Moodle
+   SQL queries based on questions generated randomly from Moodle.
    - Complete the question on Moodle.
    - Each experiment folder contains **two Markdown files**
      1. `README.md`
@@ -22,7 +22,7 @@
         You **do not need to edit** this file unless instructed.
       3. `output.md`
 
-         You **must update this file** with your answers and outputs.
+         You **must update this file** with your answers and outputs
          For each of the 10 Moodle-generated questions:
          - Paste the **question**
          - Write the **SQL query** inside the code block
