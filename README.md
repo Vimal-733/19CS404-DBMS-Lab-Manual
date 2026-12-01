@@ -27,7 +27,7 @@
          - Paste the **question**
          - Write the **SQL query** inside the code block
          - Paste a **screenshot or terminal output** below it
-3. Commit and push your changes...
+3. Commit and push your changes.
 4. Create a pull request to the original repository
 
 ### ✅ Experiments List
