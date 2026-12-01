@@ -19,7 +19,7 @@
          - 📚 **Theory**
          - 📝 **Result**
         
-        You **do not need to edit** this file unless instructed.
+        You **do not need to edit** this file unless instructed..
       3. `output.md`
 
          You **must update this file** with your answers and outputs.
