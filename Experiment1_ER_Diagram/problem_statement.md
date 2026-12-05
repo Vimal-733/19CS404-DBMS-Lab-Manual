@@ -23,8 +23,7 @@ FlexiFit Gym wants a database to manage its members, trainers, and fitness progr
 
 ### ER Diagram:
 *Paste or attach your diagram here*  
-<img width="4512" height="2082" alt="erdplus (3) (1)" src="https://github.com/user-attachments/assets/07dfd1e4-86ef-45bb-b4a5-8a599e956d00" />
-
+![ER Diagram](er_diagram_fitness.png)
 
 ### Entities and Attributes
 
@@ -108,7 +107,8 @@ A popular restaurant wants to manage reservations, orders, and billing.
 
 ### ER Diagram:
 *Paste or attach your diagram here*  
-![ER Diagram](er_diagram_restaurant.png)
+<img width="4512" height="2082" alt="erdplus (3)" src="https://github.com/user-attachments/assets/14ad8b12-ad63-4e01-8973-05003e5b1865" />
+
 
 ### Entities and Attributes
 
